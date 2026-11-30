@@ -61,8 +61,8 @@ h2.sec-title{
 .hero-media::after{
   content:"";position:absolute;inset:0;
   background:
-    linear-gradient(180deg,rgba(8,26,22,.78) 0%,rgba(8,26,22,.42) 30%,rgba(8,26,22,.72) 62%,rgba(8,26,22,.96) 100%),
-    radial-gradient(120% 80% at 50% 30%,rgba(29,77,66,.18) 0%,rgba(8,26,22,.55) 100%);
+    linear-gradient(90deg,rgba(8,26,22,.94) 0%,rgba(8,26,22,.82) 30%,rgba(8,26,22,.46) 62%,rgba(8,26,22,.62) 100%),
+    linear-gradient(180deg,rgba(8,26,22,.55) 0%,rgba(8,26,22,.2) 26%,rgba(8,26,22,.55) 66%,rgba(8,26,22,.95) 100%);
 }
 .hero-inner{
   position:relative;z-index:2;min-height:min(88vh,760px);
@@ -313,7 +313,7 @@ footer .fine{margin-top:16px;font-size:11.5px;color:rgba(232,226,211,.42)}
 @media (min-width:901px){
   .dock{
     left:50%;right:auto;transform:translateX(-50%);
-    width:min(720px,calc(100% - 48px));bottom:18px;border-radius:18px;
+    width:min(600px,calc(100% - 48px));bottom:18px;border-radius:18px;
     border:1px solid rgba(228,204,150,.34);padding:11px 12px;
   }
   footer{padding-bottom:120px}
@@ -339,6 +339,10 @@ footer .fine{margin-top:16px;font-size:11.5px;color:rgba(232,226,211,.42)}
   .facts-grid li:nth-child(2n)::before{display:block}
   .facts-grid li:nth-child(n+3){border-top:1px solid rgba(228,204,150,.16)}
   .hero-inner{min-height:78vh;padding-bottom:34px}
+  .hero-media::after{
+    background:
+      linear-gradient(180deg,rgba(8,26,22,.62) 0%,rgba(8,26,22,.3) 22%,rgba(8,26,22,.72) 58%,rgba(8,26,22,.96) 100%);
+  }
   .hero h1{font-size:clamp(30px,8.6vw,40px)}
   .hero-sub{font-size:14.5px}
   .btn{padding:13px 18px;font-size:14px}
