@@ -56,7 +56,7 @@
 
 <!-- ══ 히어로 ══ -->
 <header class="hero">
-  <div class="hero-media"><img src="assets/exterior.jpg" alt="마천유 매장 외관 — 딥그린 간판과 우드 데크" fetchpriority="high"></div>
+  <div class="hero-media"><img src="assets/exterior.jpg" srcset="assets/exterior.jpg 1200w, assets/exterior@2x.jpg 2400w" sizes="100vw" alt="마천유 매장 외관 — 딥그린 간판과 우드 데크" fetchpriority="high"></div>
   <div class="hero-inner wrap">
     <div class="hero-top">
       <div class="hero-mark">ㅁ天C &nbsp;마천유</div>
@@ -87,7 +87,7 @@
 </div>
 
 <!-- ══ 스토리 ══ -->
-<section class="sec-paper">
+<section class="sec-paper" id="story">
   <div class="wrap story-grid">
     <div class="story-copy">
       <p class="eyebrow">Our Story</p>
@@ -110,14 +110,14 @@
 </section>
 
 <!-- ══ 시그니처 ══ -->
-<section class="sec-cream">
+<section class="sec-cream" id="signature">
   <div class="wrap">
     <p class="eyebrow">Signature</p>
     <h2 class="sec-title">소갈비살, 이 가격에 이 질이면</h2>
     <p class="sec-lead">1kg를 시키면 <b>샐러드 1회</b>가 함께 나옵니다. 둘이서 넉넉히, 셋이서도 배부르게.</p>
     <div class="sig-grid">
       <div class="sig-photo">
-        <img src="assets/grill.jpg" alt="숯불 위에 올린 소갈비살" loading="lazy">
+        <img src="assets/galbi.jpg" alt="숯불에 올릴 소갈비살 — 손질한 생갈빗살" loading="lazy">
         <span class="tag">화이트와인 숙성 생갈빗살</span>
       </div>
       <div>
@@ -146,7 +146,7 @@
 </section>
 
 <!-- ══ 메뉴 ══ -->
-<section class="sec-paper">
+<section class="sec-paper" id="menu">
   <div class="wrap">
     <p class="eyebrow">Menu</p>
     <h2 class="sec-title">메뉴와 가격</h2>
@@ -193,7 +193,7 @@
 </section>
 
 <!-- ══ 공간 ══ -->
-<section class="sec-dark">
+<section class="sec-dark" id="space">
   <div class="wrap">
     <p class="eyebrow">Space</p>
     <h2 class="sec-title">층고 높은 홀, <br>문 닫는 룸, 우드 데크</h2>
@@ -202,7 +202,8 @@
       <figure class="big"><img src="assets/interior.jpg" alt="마천유 홀 내부 — 높은 층고와 원목 테이블" loading="lazy"><figcaption>층고 높은 홀 · 단체석</figcaption></figure>
       <figure><img src="assets/deodeok.jpg" alt="더덕구이" loading="lazy"><figcaption>국산 더덕구이</figcaption></figure>
       <figure><img src="assets/yukhoe.jpg" alt="한우육회" loading="lazy"><figcaption>한우육회</figcaption></figure>
-      <figure><img src="assets/skindeok.jpg" alt="소껍데기 양념구이" loading="lazy"><figcaption>소껍데기 양념구이</figcaption></figure>
+      <figure><img src="assets/skindeok.jpg" alt="양념 숯불구이" loading="lazy"><figcaption>양념 숯불구이</figcaption></figure>
+      <figure><img src="assets/menuboard.jpg" alt="마천유 매장 메뉴판" loading="lazy"><figcaption>매장 메뉴판</figcaption></figure>
     </div>
     <div class="amen">
       <div><b>단체 · 룸</b>홀과 분리된 룸 공간 · 회식·상견례 문의 환영</div>
@@ -216,7 +217,7 @@
 </section>
 
 <!-- ══ 디테일 ══ -->
-<section class="sec-cream">
+<section class="sec-cream" id="details">
   <div class="wrap">
     <p class="eyebrow">Details</p>
     <h2 class="sec-title">이 집만의 세 가지</h2>
@@ -267,9 +268,10 @@
               <table class="hours-tbl">
                 <tr><th>월 – 금</th><td>11:00 – 22:00</td></tr>
                 <tr class="bt"><th>브레이크타임 (평일)</th><td>15:00 – 17:00</td></tr>
-                <tr><th>토 · 일</th><td>11:00 – 22:00 <span style="font-size:12px;color:var(--muted)">(브레이크 없음)</span></td></tr>
+                <tr><th>토 · 일</th><td>11:00 – 22:00</td></tr>
                 <tr><th>라스트오더</th><td>21:30</td></tr>
               </table>
+              <small style="display:block;margin-top:8px;color:var(--muted);font-size:12px;line-height:1.6">주말은 브레이크타임 없이 운영합니다.</small>
             </div>
           </div>
           <div class="info-row">

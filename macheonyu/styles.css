@@ -121,7 +121,8 @@ h2.sec-title{
 .facts-grid .t{display:block;font-size:12px;color:rgba(237,231,216,.76);margin-top:5px;letter-spacing:.02em}
 
 /* ── 공통 섹션 ── */
-section{padding:74px 0}
+section{padding:74px 0;scroll-margin-top:0}
+.serif-note{font-family:var(--sans)}
 .sec-paper{background:var(--paper)}
 .sec-cream{background:var(--cream)}
 .sec-dark{background:var(--charcoal);color:#EFE8D9}
@@ -252,7 +253,7 @@ section{padding:74px 0}
 .hours-tbl{width:100%;border-collapse:collapse;margin-top:6px;font-size:14px}
 .hours-tbl th,.hours-tbl td{padding:9px 0;text-align:left;border-bottom:1px dashed var(--line-2)}
 .hours-tbl th{font-weight:600;color:var(--ink);width:46%}
-.hours-tbl td{color:var(--ink-2);text-align:right;font-variant-numeric:tabular-nums}
+.hours-tbl td{color:var(--ink-2);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .hours-tbl tr.bt td{color:var(--red);font-weight:600}
 .map-card{
   background:var(--forest);color:#F2EDDF;border-radius:20px;padding:30px 28px;
@@ -290,6 +291,14 @@ footer .fine{margin-top:16px;font-size:11.5px;color:rgba(232,226,211,.42)}
 }
 
 /* ── 반응형 ── */
+@media (min-width:901px){
+  .dock{
+    left:50%;right:auto;transform:translateX(-50%);
+    width:min(720px,calc(100% - 48px));bottom:18px;border-radius:18px;
+    border:1px solid rgba(228,204,150,.34);padding:11px 12px;
+  }
+  footer{padding-bottom:120px}
+}
 @media (max-width:900px){
   .story-grid,.sig-grid,.visit-grid{grid-template-columns:1fr;gap:32px}
   .menu-cols{grid-template-columns:1fr;gap:30px}
